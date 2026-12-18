@@ -1,5 +1,7 @@
 # Psicologia de conversão e oferta
 
+**Quando usar:** estruturação de oferta, precificação, prova social, tratamento de objeções, páginas de conversão, anúncios, e-mails comerciais ou funis éticos.
+
 Traduza estes modelos comportamentais em decisões práticas de posicionamento, copy, precificação, onboarding e páginas de conversão. Aplique no máximo 2 a 3 modelos por peça, sempre ligados a um gargalo concreto do público.
 
 ## Mapeamento do gargalo antes de escrever

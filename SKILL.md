@@ -1,6 +1,6 @@
 ---
 name: copy-de-vendas-e-conversao
-description: "Skill Copy de Vendas e Conversão: cria e otimiza textos persuasivos focados em venda, posicionamento de oferta e conversão ética. Acione automaticamente quando o usuário pedir para criar ou melhorar copywriting, aplicar psicologia comportamental ética de conversão, definir posicionamento, proposta de valor, arquitetura de planos, precificação, ancoragem de preço, tratamento de objeções, prova social, onboarding persuasivo, e-mails comerciais, headlines, anúncios e funis de vendas. Não acione apenas para limpar cara de IA ou humanizar textos sem foco comercial ou de conversão (escrita-humana-sem-ia-ptbr), nem para codar layout HTML/CSS de landing page ou e-mail HTML (criar-sites-e-web-apps), README ou empacotamento de Agent Skills no GitHub (preparar-pushing-github), prompts para outras IAs (criador-de-prompts-para-ia / prompts-para-geradores-de-video), ideação de oferta do zero (work-brainstorm), auditoria de código (cyclic-worker-team) ou contratos literais."
+description: "Skill Agent Copy de Vendas e Conversão: cria e otimiza textos persuasivos para venda, posicionamento, proposta de valor, planos, precificação, objeções, prova social, headlines, anúncios, e-mails comerciais e funis éticos. Otimizada para economia de janela de contexto (carregamento progressivo). Não use só para humanizar texto sem foco comercial (escrita-humana-sem-ia-ptbr) nem codar layout."
 license: MIT
 metadata:
   author: Tiagoworks
@@ -41,6 +41,17 @@ Carregue `references/psicologia-de-conversao-e-oferta.md` ao trabalhar em qualqu
 3. **Fidelidade factual:** nunca invente depoimentos, números de clientes, resultados ou garantias que não existam na oferta real.
 4. **Argumento orientado a valor:** troque adjetivos vagos por benefícios verificáveis, mecanismos claros, comparação justa de custo-benefício e próximos passos objetivos.
 5. **Ritmo orientado à decisão:** conduza o leitor do contexto ao próximo passo com hierarquia clara, respeitando o canal e encerrando assim que a chamada para ação estiver sustentada.
+
+## Execução agêntica adaptativa
+
+Antes de redigir, avalie os 3 pontos de análise objetivos abaixo. **Regra de decisão:** se **1 ou mais** critérios forem verdadeiros, execute no **Modo em Etapas**; só use **Modo Direto** se **TODOS** forem falsos.
+
+1. A entrega cobre mais de 1 bloco ou peça (página de oferta, sequência de e-mails, arquitetura de planos ou funil).
+2. Envolve precificação, múltiplas objeções ou posicionamento novo.
+3. Exige checagem factual rigorosa de provas, métricas ou garantias contra promessas exageradas.
+
+- **Modo Direto (1 passada):** todos os critérios acima falsos (ajuste rápido em 1 headline, 1 CTA, 1 resposta curta a objeção ou revisão pontual). Entregue direto em passada única com checagem rápida de clareza e fidelidade factual.
+- **Modo em Etapas (gates `PASS`/`CORRIGIR`):** 1 ou mais critérios verdadeiros. Quebre em etapas dinâmicas (diagnóstico do gargalo, seleção de 2 a 3 modelos mentais, redação e validação) com gates binários (`PASS`/`CORRIGIR`). Se um gate reprovar (ex.: dado inventado, escassez falsa ou CTA confuso), faça loop cirúrgico apenas na dobra ou mensagem em `CORRIGIR` até fechar `PASS`.
 
 ## Fluxo recomendado
 
